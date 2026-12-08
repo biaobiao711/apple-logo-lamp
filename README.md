@@ -17,7 +17,7 @@
 | 切换机盖标志灯 | `⌃⌥⌘L` |
 | 切换贴顶刘海 | `⌃⌥⌘N` |
 
-在菜单中可以查看两项的开关状态，也可以在「设置…」里分别录制、清除或恢复默认快捷键。
+在菜单中选择对应项目即可切换开关。在「设置…」里可以分别录制、清除或恢复默认快捷键。
 
 贴顶刘海通过鼠标可穿透的浮层显示。它支持普通桌面切换，进入全屏后暂停，回到普通桌面后恢复。
 
@@ -39,3 +39,11 @@ open "../output/Apple 标志灯.app"
 ```
 
 构建的应用位于仓库上一级的 `output` 目录。
+
+## GitHub Packages
+
+GitHub Packages 提供与 Release 相同的 ZIP。安装 ORAS 后可从终端下载。[查看已发布的包](https://github.com/users/biaobiao711/packages/container/package/apple-logo-lamp) · [安装 ORAS](https://oras.land/docs/installation/)
+
+```bash
+oras pull ghcr.io/biaobiao711/apple-logo-lamp:v1.5.3
+```
